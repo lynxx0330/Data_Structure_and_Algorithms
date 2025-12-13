@@ -1,8 +1,8 @@
-## 🏛️ Data Structures and Algorithms Project: University Management System (UMS)
+##🏛️ Data Structures and Algorithms Project: University Management System (UMS)
 
 *Robust Console Application Demonstrating Core Data Structures*
 
-## 🎯 Project Goal & Technical Focus
+##🎯 Project Goal & Technical Focus
 
 This project serves as a practical demonstration of fundamental **Data Structures and Algorithms (DSA)** applied to a complex, real-world scenario: a University Management System (UMS).
 
@@ -10,7 +10,7 @@ The primary goal was to design and implement efficient, scalable solutions for c
 
 -----
 
-## ⚙️ Implemented Data Structures & Algorithms
+##⚙️ Implemented Data Structures & Algorithms
 
 The UMS leverages several core data structures to efficiently manage and link campus data:
 
@@ -21,7 +21,7 @@ The UMS leverages several core data structures to efficiently manage and link ca
 
 -----
 
-## ✨ System Architecture and Subsystems
+##✨ System Architecture and Subsystems
 
 The application is structured into four main, interconnected subsystems, ensuring a clean separation of concerns and modularity:
 
@@ -30,7 +30,7 @@ The application is structured into four main, interconnected subsystems, ensurin
 3.  **Tutorial Group Management Subsystem:** Organizes students and courses into specific tutorial groups.
 4.  **Assignment Team Subsystem:** Facilitates the creation and management of student teams for coursework and assignments.
 
-### 🌐 User Interface Flow
+###🌐 User Interface Flow
 
 The system features a simple, numeric **Command Line Interface (CLI)** menu for easy navigation between the four subsystems.
 
@@ -41,7 +41,7 @@ The system features a simple, numeric **Command Line Interface (CLI)** menu for 
 
 -----
 
-## 🚀 Getting Started (Run Instructions)
+##🚀 Getting Started (Run Instructions)
 
 This project requires a Java Development Kit (JDK) or C++ compiler depending on the language used.
 
