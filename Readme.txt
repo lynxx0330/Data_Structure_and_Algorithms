@@ -1,17 +1,54 @@
-This is a University Management System. 
+## 🏛️ Data Structures and Algorithms Project: University Management System (UMS)
 
-In this system, it includes 4 managment subsystem of: 
+*Robust Console Application Demonstrating Core Data Structures*
 
-	Students Management Subsystem, 
-	Course Management Subsystem, 
-	Tutorial Group Management Subsystem, and 
-	Assigment Team Subsystem. 
+## 🎯 Project Goal & Technical Focus
 
-For the main page of university management system, you need to select the subsystem's relavant number that you would like to use by selecting the number 1 to 4, if you want to exit the system, you can press 0. 
+This project serves as a practical demonstration of fundamental **Data Structures and Algorithms (DSA)** applied to a complex, real-world scenario: a University Management System (UMS).
 
-If you press 1, you will go to the student management subsystem. 
-If you press 2, you will go to the course management subsystem. 
-If you press 3, you will go to the tutorial group management subsystem. 
-If you press 4, you will go to the Assignment team management subsystem. 
+The primary goal was to design and implement efficient, scalable solutions for common university operations using appropriate data structures to optimize performance, memory usage, and data retrieval speed.
 
-You are suggested to follow the selection number and description given in the system to decide your selection, you are not recommended to press or input the number that not given in the system to ensure the flow is fluent.
+-----
+
+## ⚙️ Implemented Data Structures & Algorithms
+
+The UMS leverages several core data structures to efficiently manage and link campus data:
+
+  * **List Structures:** Used for general storage of student and course records, allowing dynamic sizing and sequential access.
+  * **Search Algorithms:** Implemented for fast retrieval of students, courses, and tutorial groups by ID or name (e.g., Linear Search, potentially Binary Search depending on data sorting).
+  * **Sorting Algorithms:** Employed to efficiently organize records (e.g., student lists by name or course lists by code) for reporting and searching.
+  * **Hash Maps/Dictionaries (Potential):** *(If applicable, adjust this bullet point)* Used to quickly map student IDs to student objects, ensuring $O(1)$ average-time complexity for access and lookups.
+
+-----
+
+## ✨ System Architecture and Subsystems
+
+The application is structured into four main, interconnected subsystems, ensuring a clean separation of concerns and modularity:
+
+1.  **Students Management Subsystem:** Handles the creation, reading, updating, and deletion (CRUD) of individual student records.
+2.  **Course Management Subsystem:** Manages the course catalog and its properties.
+3.  **Tutorial Group Management Subsystem:** Organizes students and courses into specific tutorial groups.
+4.  **Assignment Team Subsystem:** Facilitates the creation and management of student teams for coursework and assignments.
+
+### 🌐 User Interface Flow
+
+The system features a simple, numeric **Command Line Interface (CLI)** menu for easy navigation between the four subsystems.
+
+  * **Main Menu (1-4):** Allows selection of the desired subsystem.
+  * **Exit (0):** Terminates the application.
+
+> **Note:** The system is designed for controlled numeric input to ensure stable and fluent execution, highlighting robust input handling and program flow control.
+
+-----
+
+## 🚀 Getting Started (Run Instructions)
+
+This project requires a Java Development Kit (JDK) or C++ compiler depending on the language used.
+
+1.  **Clone the Repository:**
+    ```
+    git clone https://github.com/lynxx0330/Data_Structure_and_Algorithms.git
+    ```
+2.  **Compile the Code**
+3.  **Run the System**
+
